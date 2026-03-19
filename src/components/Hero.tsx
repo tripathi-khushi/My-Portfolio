@@ -4,12 +4,13 @@ import { ArrowRight, Download, Github, Linkedin, Twitter } from 'lucide-react';
 const navigation = ['About', 'Skills', 'Projects', 'Connect'];
 const systemHeavy =
   'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"';
+const smoothEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const sectionLink = (item: string) => (item === 'Connect' ? '#contact' : `#${item.toLowerCase()}`);
 
 const Hero = () => {
   const socials = [
-    { label: 'LinkedIn', href: '#', icon: Linkedin },
-    { label: 'GitHub', href: '#', icon: Github },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/khushi-tripathii/', icon: Linkedin },
+    { label: 'GitHub', href: 'https://github.com/tripathi-khushi', icon: Github },
     { label: 'Twitter', href: '#', icon: Twitter }
   ];
 
@@ -27,7 +28,7 @@ const Hero = () => {
         <motion.header
           initial={{ opacity: 0, y: -18 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] as any }}
+          transition={{ duration: 0.75, ease: smoothEase }}
           className="flex items-start justify-between gap-5"
         >
           <a href="#home" className="group flex cursor-pointer flex-col leading-none">
@@ -40,7 +41,7 @@ const Hero = () => {
             </div>
             <span className="mt-1.5 flex items-center gap-2 text-[9px] font-mono uppercase tracking-[0.4em] text-zinc-400">
               <span className="h-[1px] w-2 bg-zinc-300" />
-              Digital Creator
+              FullStack Developer
             </span>
           </a>
 
@@ -62,7 +63,7 @@ const Hero = () => {
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.55, delay: 0.12, ease: [0.22, 1, 0.36, 1] as any }}
+            transition={{ duration: 0.55, delay: 0.12, ease: smoothEase }}
             className="mb-10 inline-flex items-center gap-3 rounded-full border border-zinc-200 bg-zinc-50/80 px-3 py-1 backdrop-blur-sm"
           >
             <span className="relative flex h-2 w-2">
@@ -77,7 +78,7 @@ const Hero = () => {
                 <motion.div
                   initial={{ opacity: 0, x: -40 }}
                   animate={{ opacity: 1, x: 0 }}
-                  transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] as any }}
+                  transition={{ duration: 0.9, delay: 0.2, ease: smoothEase }}
                   className="mb-8 space-y-2"
                 >
                   <h1
@@ -92,7 +93,7 @@ const Hero = () => {
                 <motion.div
                   initial={{ opacity: 0, y: 34 }}
                   animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.85, delay: 0.35, ease: [0.22, 1, 0.36, 1] as any }}
+                  transition={{ duration: 0.85, delay: 0.35, ease: smoothEase }}
                   className="flex flex-col gap-6 md:flex-row md:items-center md:gap-12"
                 >
                   <div className="flex items-center gap-4">
@@ -122,7 +123,7 @@ const Hero = () => {
                     </span>
                   </a>
                   <a
-                    href="#resume"
+                    href="https://drive.google.com/file/d/1rjXH-IcUEf163NRa61w-HYSk3LXSXPCE/view?usp=sharing"
                     className="flex min-w-[180px] flex-1 items-center justify-center gap-2 rounded-full border border-black bg-white px-8 py-4 text-xs font-black uppercase tracking-widest text-black transition-all hover:bg-zinc-50 md:flex-initial"
                     style={{ fontFamily: systemHeavy }}
                   >
