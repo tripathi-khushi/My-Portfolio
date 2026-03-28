@@ -52,6 +52,8 @@ const internshipAndTraining = [
   }
 ];
 
+const smoothEase: [number, number, number, number] = [0.23, 1, 0.32, 1];
+
 const Experience = () => {
   return (
     <section id="resume" className="border-t border-zinc-200 bg-[#f7f7f8] px-6 py-24 text-zinc-900 md:px-10 md:py-28">
@@ -60,7 +62,7 @@ const Experience = () => {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1] as any }}
+          transition={{ duration: 0.6, ease: smoothEase }}
           className="mb-14 text-4xl font-black tracking-tight text-black md:text-6xl"
         >
           Education <span className="text-zinc-500">& Internship</span>
@@ -72,7 +74,7 @@ const Experience = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-100px' }}
-            transition={{ duration: 0.6, delay: 0.1, ease: [0.23, 1, 0.32, 1] as any }}
+            transition={{ duration: 0.6, delay: 0.1, ease: smoothEase }}
             className="rounded-2xl border border-zinc-200 bg-white/70 p-6 backdrop-blur-sm"
           >
             <div className="mb-4 flex items-start justify-between gap-3 border-b border-zinc-200 pb-4">
@@ -113,7 +115,7 @@ const Experience = () => {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-100px' }}
-            transition={{ duration: 0.6, delay: 0.2, ease: [0.23, 1, 0.32, 1] as any }}
+            transition={{ duration: 0.6, delay: 0.2, ease: smoothEase }}
             className="rounded-2xl border border-zinc-200 bg-white/70 p-6 backdrop-blur-sm"
           >
             <div className="mb-4 flex items-start justify-between gap-3 border-b border-zinc-200 pb-4">
@@ -154,6 +156,7 @@ const Experience = () => {
             </div>
           </motion.div>
         </div>
+
       </div>
     </section>
   );

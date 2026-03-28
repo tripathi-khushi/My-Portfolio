@@ -5,6 +5,7 @@ import Biography from './components/Biography';
 import Inventory from './components/Inventory';
 import Portfolio from './components/Portfolio';
 import Experience from './components/Experience';
+import Credentials from './components/Credentials';
 import GithubPulse from './components/GithubPulse';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
@@ -40,6 +41,7 @@ function App() {
         <Inventory />
         <Portfolio />
         <Experience />
+        <Credentials />
         <GithubPulse />
         <Contact />
       </main>
