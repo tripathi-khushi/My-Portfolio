@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Download, Github, Linkedin, Twitter } from 'lucide-react';
 
-const navigation = ['About', 'Skills', 'Projects', 'Education', 'Internship', 'Training', 'Connect'];
+const navigation = ['About', 'Skills', 'Projects', 'Education', 'Internship', 'Connect'];
 const systemHeavy =
   'ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"';
 const smoothEase: [number, number, number, number] = [0.22, 1, 0.36, 1];
