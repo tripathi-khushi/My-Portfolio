@@ -71,11 +71,12 @@ const Experience = () => {
         <div className="grid gap-10 md:grid-cols-2 md:gap-14">
           {/* Education */}
           <motion.div
+            id="education"
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '-100px' }}
             transition={{ duration: 0.6, delay: 0.1, ease: smoothEase }}
-            className="rounded-2xl border border-zinc-200 bg-white/70 p-6 backdrop-blur-sm"
+            className="scroll-mt-28 rounded-2xl border border-zinc-200 bg-white/70 p-6 backdrop-blur-sm"
           >
             <div className="mb-4 flex items-start justify-between gap-3 border-b border-zinc-200 pb-4">
               <span className="text-xs font-black uppercase tracking-[0.16em] text-zinc-500">Education</span>
@@ -124,7 +125,11 @@ const Experience = () => {
 
             <div className="space-y-8">
               {internshipAndTraining.map((entry) => (
-                <div key={entry.title} className="space-y-3">
+                <div
+                  key={entry.title}
+                  id={entry.title.includes('Internship') ? 'internship' : 'training'}
+                  className="scroll-mt-28 space-y-3"
+                >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-lg font-black tracking-tight text-black">{entry.title}</h3>
                     <span className="text-[11px] font-semibold uppercase tracking-[0.1em] text-zinc-400">{entry.period}</span>

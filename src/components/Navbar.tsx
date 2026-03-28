@@ -1,5 +1,15 @@
 import { useState, useEffect } from 'react';
 
+const navItems = [
+  { label: 'ABOUT', href: '#about' },
+  { label: 'SKILLS', href: '#skills' },
+  { label: 'PROJECTS', href: '#projects' },
+  { label: 'EDUCATION', href: '#education' },
+  { label: 'INTERNSHIP', href: '#internship' },
+  { label: 'TRAINING', href: '#training' },
+  { label: 'CONNECT', href: '#contact' }
+];
+
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -19,9 +29,11 @@ const Navbar = () => {
           Khushi Tripathi
         </a>
         <nav className="hidden md:flex gap-8 text-[13px] font-medium tracking-wide text-muted">
-          <a href="#collaborate" className="hover:text-foreground transition-colors">Collaborate</a>
-          <a href="#resume" className="hover:text-foreground transition-colors">Resume</a>
-          <a href="#contact" className="hover:text-foreground transition-colors">Get In Touch</a>
+          {navItems.map((item) => (
+            <a key={item.label} href={item.href} className="hover:text-foreground transition-colors">
+              {item.label}
+            </a>
+          ))}
         </nav>
         {/* Mobile hamburger */}
         <button className="md:hidden p-2" onClick={() => setMenuOpen(!menuOpen)}>
@@ -37,9 +49,11 @@ const Navbar = () => {
       {/* Mobile menu */}
       {menuOpen && (
         <div className="md:hidden absolute top-full left-0 w-full bg-white/95 backdrop-blur-md border-t border-border px-6 py-6 flex flex-col gap-4 text-sm font-medium text-muted">
-          <a href="#collaborate" onClick={() => setMenuOpen(false)} className="hover:text-foreground transition-colors">Collaborate</a>
-          <a href="#resume" onClick={() => setMenuOpen(false)} className="hover:text-foreground transition-colors">Resume</a>
-          <a href="#contact" onClick={() => setMenuOpen(false)} className="hover:text-foreground transition-colors">Get In Touch</a>
+          {navItems.map((item) => (
+            <a key={item.label} href={item.href} onClick={() => setMenuOpen(false)} className="hover:text-foreground transition-colors">
+              {item.label}
+            </a>
+          ))}
         </div>
       )}
     </header>
